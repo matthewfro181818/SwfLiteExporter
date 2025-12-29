@@ -1,0 +1,11 @@
+<project>
+    <meta title="SWFLite Universal Exporter"/>
+    <app main="Main" file="swflite-exporter"/>
+    <source path="src"/>
+
+    <haxelib name="openfl"/>
+    <haxelib name="swf"/>
+    <haxelib name="format"/>
+
+    <window width="1" height="1"/>
+</project>

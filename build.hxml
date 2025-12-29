@@ -1,0 +1,6 @@
+-cp src
+-lib openfl
+-lib swf
+-lib format
+-main Main
+-neko export.n
